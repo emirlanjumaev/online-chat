@@ -170,7 +170,7 @@ export default function Channel() {
           </Grid>
           <Grid item size={12} className="bg-secondary py-4 px-4 relative">
             <Tooltip
-              title="Назначение: Используется для создания нового документа в коллекции с автоматически сгенерированным ID."
+              title="Чтобы отправлять сообщения в чат, сначала подпишитесь на наш канал!"
               arrow
               placement="top"
               followCursor
