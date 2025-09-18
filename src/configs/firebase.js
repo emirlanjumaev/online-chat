@@ -1,10 +1,9 @@
-// src/firebase.js
 import { initializeApp } from "firebase/app";
 import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyBmvjk-VkO9PBPaNyucn4GGAMHwWM__ZuI",
+  apiKey: process.env.NEXT_PUBLIC_API_KEY,
   authDomain: "chat-6a86b.firebaseapp.com",
   projectId: "chat-6a86b",
   storageBucket: "chat-6a86b.appspot.com",
